@@ -1,0 +1,56 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CodeUTILS</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>CodeUTILS</h1>
+      <p>Local utilities. Select a tool and run it.</p>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>Image Optimizer</h2>
+        <form id="imgForm">
+          <div class="row">
+            <label>Input Folder</label>
+            <input type="text" id="inputDir" placeholder="C:\\path\\to\\images" required />
+          </div>
+          <div class="row">
+            <label>Output Folder</label>
+            <input type="text" id="outputDir" placeholder="C:\\path\\to\\images_optimized" required />
+          </div>
+          <div class="row">
+            <label>Format</label>
+            <select id="format">
+              <option value="avif" selected>AVIF</option>
+              <option value="webp">WebP</option>
+            </select>
+          </div>
+          <div class="row">
+            <label>Max Width</label>
+            <input type="number" id="maxWidth" value="1280" min="1" />
+          </div>
+          <div class="row">
+            <label>Max Height</label>
+            <input type="number" id="maxHeight" value="1280" min="1" />
+          </div>
+          <div class="row">
+            <label>Quality</label>
+            <input type="number" id="quality" value="60" min="1" max="100" />
+          </div>
+          <div class="actions">
+            <button type="submit">Run</button>
+          </div>
+        </form>
+        <pre id="result" class="result"></pre>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

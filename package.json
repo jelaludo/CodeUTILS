@@ -1,0 +1,22 @@
+﻿{
+  "name": "codeutils",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local utilities collection with a web landing page to run scripts.",
+  "scripts": {
+    "start": "node backend/index.js",
+    "dev": "nodemon backend/index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "fast-glob": "^3.3.2",
+    "morgan": "^1.10.0",
+    "sharp": "^0.33.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
